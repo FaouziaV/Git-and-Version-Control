@@ -1,0 +1,24 @@
+SET 3 – RETAIL PRICING ENGINE GIT EXERCISE
+Fork and clone simulated with local bare repositories; upstream added, fetched, merged and fork synced.
+Feature branch created, small conventional commits pushed; PR template and review checklist supplied.
+Three-file conflict from parallel PR branches reproduced and resolved; decisions in conflict_notes.md.
+Unfinished work stashed while hotfix was committed, then restored.
+Git bisect started with known good/bad commits and identified the regression commit: 3c1e6fba4d23
+Urgent hotfix commit cherry-picked onto maintenance branch.
+Final graph:
+* 3c1e6fb bug: introduce price calculation regression
+* 55d4f68 test: add known-good price check
+* dbe5b83 fix: urgent pricing hotfix
+| * b2df8d6 test: cover festival discount
+| * f083c88 feat: add festival discount rule
+|/  
+| *   630a93c merge: resolve retail pricing pull request conflicts
+| |\  
+| | * 1918579 feat: update pricing files for feature/pr-two
+| |/  
+|/|   
+| * d03c152 feat: update pricing files for feature/pr-one
+|/  
+* ef30a35 feat: add product categories
+* 5aae963 docs: describe pricing engine
+* 392a6ab feat: add base pricing rule

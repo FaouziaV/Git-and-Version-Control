@@ -1,0 +1,40 @@
+SET 2 – HEALTHCARE REPORTING GIT EXERCISE
+Cloned supplied bare repository; created develop and feature branches.
+Conventional commits created; last message amended before push.
+Feature branch rebased onto latest develop.
+Non-fast-forward merge commit created. Graph:
+*   10dd156 merge: monthly discharge summary
+|\  
+| * dca5a8f feat: implement monthly discharge summary
+| * 6eb7d1f feat: add monthly summary
+|/  
+* c334835 chore: update develop reporting convention
+| * cc831a5 feat: implement monthly discharge summary
+| * 16d66ad feat: add monthly summary
+|/  
+* ed306c5 chore: create develop branch
+* e772fe1 feat: add discharge report
+* fa94df3 docs: add repository overview
+Fast-forward merge performed with --ff-only; no merge commit was necessary.
+Three-file conflict generated and resolved with documented decision in conflict_notes.md.
+Annotated tag v1.0.0 created; faulty shared commit undone with git revert (history preserved).
+Final graph:
+* 6efe22e (HEAD -> develop) Revert "fix: temporary faulty shared change"
+* 4aa9ac9 fix: temporary faulty shared change
+*   3396586 (tag: v1.0.0) merge: resolve healthcare report conflicts
+|\  
+| * e67376e (feature/conflict-a) feat: update three report files
+* | 0aace4d feat: revise report files on develop
+|/  
+* b454763 (feature/ff-example) docs: add fast-forward example
+*   10dd156 (origin/develop) merge: monthly discharge summary
+|\  
+| * dca5a8f (feature/monthly-discharge-summary) feat: implement monthly discharge summary
+| * 6eb7d1f feat: add monthly summary
+|/  
+* c334835 chore: update develop reporting convention
+| * cc831a5 (origin/feature/monthly-discharge-summary) feat: implement monthly discharge summary
+| * 16d66ad feat: add monthly summary
+|/  
+* ed306c5 chore: create develop branch
+* e772fe1 (origin/main) feat: add discharge report
